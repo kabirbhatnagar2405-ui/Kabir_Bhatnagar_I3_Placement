@@ -1,0 +1,3 @@
+therapy_type,trials,successes,success_rate,ci_low,ci_high
+Monotherapy,215,160,74.4,68.2,79.8
+Combination,401,293,73.1,68.5,77.2

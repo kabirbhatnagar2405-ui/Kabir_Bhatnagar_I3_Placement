@@ -1,0 +1,137 @@
+indication,phase,trials,success_rate
+Actinic Keratosis,PHASE3,3,100.0
+Acute Lymphoblastic Leukemia,PHASE1,5,60.0
+Acute Lymphoblastic Leukemia,PHASE2,6,50.0
+Acute Myeloid Leukemia,PHASE1,9,44.44444444444444
+Acute Myeloid Leukemia,PHASE2,20,30.0
+Adult T-Cell Leukemia/Lymphoma,PHASE1/PHASE2,5,0.0
+Anal Cancer,PHASE1,3,100.0
+Anemia,PHASE2,3,100.0
+Anemia,PHASE3,5,100.0
+Bladder Cancer,PHASE1,3,66.66666666666666
+Bladder Cancer,PHASE2,4,0.0
+Bladder Cancer,PHASE3,3,66.66666666666666
+Breast Cancer,PHASE1,26,65.38461538461539
+Breast Cancer,PHASE1/PHASE2,11,72.72727272727273
+Breast Cancer,PHASE2,31,83.87096774193549
+Breast Neoplasm,PHASE2,6,100.0
+Burkitt Lymphoma,PHASE1/PHASE2,6,0.0
+Cancer,PHASE1,10,80.0
+Cancer,PHASE2,6,100.0
+Central Nervous System Neoplasm,PHASE2,5,60.0
+Central Nervous System Neoplasm,PHASE3,3,100.0
+Cervical Cancer,PHASE1/PHASE2,3,66.66666666666666
+Cervical Cancer,PHASE2,6,83.33333333333334
+Chronic Lymphocytic Leukemia,PHASE1/PHASE2,5,100.0
+Chronic Lymphocytic Leukemia,PHASE2,7,71.42857142857143
+Chronic Myeloid Leukemia,PHASE2,5,100.0
+Colon Carcinoma,PHASE1,7,100.0
+Colon Carcinoma,PHASE1/PHASE2,4,75.0
+Colon Carcinoma,PHASE2,3,66.66666666666666
+Colorectal Cancer,PHASE1,6,83.33333333333334
+Colorectal Cancer,PHASE1/PHASE2,4,100.0
+Colorectal Cancer,PHASE2,16,31.25
+Colorectal Cancer,PHASE3,4,100.0
+Connective and Soft Tissue Neoplasm,PHASE2,3,100.0
+Connective and Soft Tissue Neoplasm,PHASE3,3,100.0
+Diffuse Large B-Cell Lymphoma,PHASE1,4,100.0
+Diffuse Large B-Cell Lymphoma,PHASE1/PHASE2,11,9.090909090909092
+Diffuse Large B-Cell Lymphoma,PHASE2,10,100.0
+Digestive System Neoplasm,PHASE1,7,42.857142857142854
+Digestive System Neoplasm,PHASE1/PHASE2,11,90.9090909090909
+Digestive System Neoplasm,PHASE2,5,60.0
+Endometrial Cancer,PHASE2,3,100.0
+Epithelial Neoplasm,PHASE1,8,25.0
+Epithelial Neoplasm,PHASE1/PHASE2,3,100.0
+Epithelial Neoplasm,PHASE2,6,66.66666666666666
+Esophageal Cancer,PHASE2,8,62.5
+Fallopian Tube Cancer,PHASE2,4,50.0
+Female Reproductive System Neoplasm,PHASE2,7,85.71428571428571
+Gastric Cancer,PHASE1,6,66.66666666666666
+Gastric Cancer,PHASE2,3,66.66666666666666
+Gastroesophageal Junction Cancer,PHASE1,4,25.0
+Germ Cell Tumor,PHASE2,3,100.0
+Glioblastoma,PHASE1/PHASE2,3,100.0
+Glioblastoma,PHASE2,5,80.0
+Glioma,PHASE1,4,100.0
+Grade 1 Follicular Lymphoma,PHASE1/PHASE2,6,0.0
+Grade 2 Follicular Lymphoma,PHASE1/PHASE2,6,0.0
+Grade 3 Follicular Lymphoma,PHASE1/PHASE2,6,0.0
+Hairy Cell Leukemia,PHASE1/PHASE2,3,0.0
+Head and Neck Neoplasm,PHASE1,4,75.0
+Head and Neck Neoplasm,PHASE1/PHASE2,5,80.0
+Head and Neck Neoplasm,PHASE2,8,50.0
+Head and Neck Squamous Cell Carcinoma,PHASE1,5,0.0
+Hematology,EARLY_PHASE1,3,100.0
+Hematology,PHASE1,6,83.33333333333334
+Hematology,PHASE1/PHASE2,4,25.0
+Hematology,PHASE2,8,87.5
+Hodgkin Lymphoma,PHASE1/PHASE2,6,16.666666666666664
+Hodgkin Lymphoma,PHASE2,3,100.0
+Hypopharyngeal Cancer,PHASE1,3,0.0
+Kidney Wilms Tumor,PHASE2,3,66.66666666666666
+Laryngeal Cancer,PHASE1,6,0.0
+Leukemia,PHASE1,5,100.0
+Leukemia,PHASE1/PHASE2,3,66.66666666666666
+Leukemia,PHASE2,6,83.33333333333334
+Lip and Oral Cavity Cancer,PHASE1,7,0.0
+Lip and Oral Cavity Cancer,PHASE1/PHASE2,4,100.0
+Liver Cancer,PHASE1,3,66.66666666666666
+Male Reproductive System Neoplasm,PHASE1,6,83.33333333333334
+Male Reproductive System Neoplasm,PHASE1/PHASE2,4,100.0
+Male Reproductive System Neoplasm,PHASE2,3,100.0
+Mantle Cell Lymphoma,PHASE1/PHASE2,6,0.0
+Marginal Zone Lymphoma,PHASE1/PHASE2,6,0.0
+Metastatic Melanoma,PHASE1,3,66.66666666666666
+Multiple Myeloma,PHASE1,11,63.63636363636363
+Multiple Myeloma,PHASE1/PHASE2,6,50.0
+Multiple Myeloma,PHASE2,20,30.0
+Mycosis Fungoides and Sezary Syndrome,PHASE1/PHASE2,9,0.0
+Myelodysplastic Syndrome,PHASE1,5,80.0
+Myelodysplastic Syndrome,PHASE1/PHASE2,4,25.0
+Myelodysplastic Syndrome,PHASE2,8,87.5
+Myelodysplastic Syndrome,PHASE3,3,100.0
+Myeloproliferative Neoplasm,PHASE2,4,100.0
+Neoplasms,PHASE1,7,85.71428571428571
+Neuroendocrine Tumors,PHASE1,3,100.0
+Non-Hodgkin Lymphoma,PHASE1,4,100.0
+Non-Hodgkin Lymphoma,PHASE1/PHASE2,9,11.11111111111111
+Non-Hodgkin Lymphoma,PHASE2,8,100.0
+Non-Small Cell Lung Cancer,PHASE1,17,41.17647058823529
+Non-Small Cell Lung Cancer,PHASE1/PHASE2,11,90.9090909090909
+Non-Small Cell Lung Cancer,PHASE2,16,62.5
+Oropharyngeal Cancer,PHASE1,3,0.0
+Ovarian Cancer,PHASE1,7,85.71428571428571
+Ovarian Cancer,PHASE1/PHASE2,4,75.0
+Ovarian Cancer,PHASE2,11,81.81818181818183
+Ovarian Germ Cell Tumor,PHASE2,4,100.0
+Pancreatic Cancer,PHASE1,15,66.66666666666666
+Pancreatic Cancer,PHASE1/PHASE2,8,75.0
+Pancreatic Cancer,PHASE2,6,100.0
+Primary Cutaneous T-Cell Non-Hodgkin Lymphoma,PHASE1/PHASE2,5,20.0
+Primary Myelofibrosis,PHASE2,3,100.0
+Primary Peritoneal Cancer,PHASE2,3,66.66666666666666
+Prostate Cancer,PHASE1,6,16.666666666666664
+Prostate Cancer,PHASE2,11,81.81818181818183
+Prostate Cancer,PHASE3,7,57.14285714285714
+Rectal Carcinoma,PHASE1,6,100.0
+Renal Cell Carcinoma,PHASE1,4,25.0
+Renal Cell Carcinoma,PHASE1/PHASE2,7,42.857142857142854
+Renal Cell Carcinoma,PHASE2,3,66.66666666666666
+Salivary Gland Cancer,PHASE1,4,0.0
+Salivary Gland Cancer,PHASE1/PHASE2,4,100.0
+Skin Melanoma,PHASE1,4,75.0
+Skin Melanoma,PHASE2,7,85.71428571428571
+Small Lymphocytic Lymphoma,PHASE1/PHASE2,10,40.0
+Solid Tumors,PHASE1,39,84.61538461538461
+Solid Tumors,PHASE1/PHASE2,5,80.0
+Solid Tumors,PHASE2,3,33.33333333333333
+T-Cell Non-Hodgkin Lymphoma,PHASE1/PHASE2,4,0.0
+Testicular Germ Cell Cancer,PHASE2,4,100.0
+Testicular Non-Seminomatous Germ Cell Tumor,PHASE2,4,100.0
+Thoracic Neoplasm,PHASE1,6,100.0
+Thoracic Neoplasm,PHASE2,9,33.33333333333333
+Thoracic Neoplasm,PHASE3,3,66.66666666666666
+Tumors,PHASE1,3,66.66666666666666
+Urothelial Carcinoma,PHASE2,3,0.0
+Uveal Melanoma,PHASE2,4,100.0

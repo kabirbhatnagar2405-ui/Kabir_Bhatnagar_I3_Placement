@@ -1,0 +1,3 @@
+io_status,trials,successes,success_rate,ci_low,ci_high
+Non-Immunotherapy,545,404,74.1,70.3,77.6
+Immunotherapy,71,49,69.0,57.5,78.6

@@ -1,0 +1,7 @@
+family,trials,successes,success_rate,ci_low,ci_high
+Cytotoxic,217,168,77.4,71.4,82.5
+Precision RTK,70,54,77.1,66.0,85.4
+MAPK/PI3K,24,17,70.8,50.8,85.1
+Angiogenesis,47,33,70.2,56.0,81.3
+Immuno-Oncology,71,49,69.0,57.5,78.6
+Epigenetic,35,20,57.1,40.9,72.0
